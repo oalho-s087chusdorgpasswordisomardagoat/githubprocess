@@ -1,11 +1,26 @@
 body {
   background-color: lightskyblue;
+  padding: 1rem;
+  font-family: Arial, Helvetica, sans-serif;
 }
 h1 {
   background-color: white;
   text-align: center;
+  padding: 1rem;
+  border-radius: 10px;
+  border: 5px solid navy;
 }
 h2 {
   background-color: navy;
+  text-align: center;
   color: white;
+  padding: 1rem;
+  border-radius: 10px;
+  border: 5px solid white;
+}
+ul {
+  background-color: white;
+  padding: 1rem;
+  border-radius: 10px;
+  border: 5px solid navy;
 }
